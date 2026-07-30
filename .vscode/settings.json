@@ -1,0 +1,4 @@
+{
+    "python.defaultInterpreterPath": "/Users/srhk/OpenAI_Labs/my_first_llm_app/.venv/bin/python3",
+    "python.terminal.activateEnvironment": true
+}
